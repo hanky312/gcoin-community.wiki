@@ -23,6 +23,10 @@ For Fedora 22 or later:
 
     cd ~
     git clone https://github.com/OpenNetworking/gcoin-community.git
+
+    cd ~/gcoin-community/src
+    git checkout 1.1
+
     cd ~/gcoin-community
     ./autogen.sh --without-miniupnpc CXX='c++ -std=c++03'
     make 
