@@ -6,11 +6,18 @@ Post questions and get advice from other people using Gcoin.
 
 https://groups.google.com/forum/#!forum/gcoins
 
+## System Requirements
+
+MINIMAL
+
+    RAM: 3.0 GB
+    Hard drive space: 15 GB
+
 ## Installing the Dependencies 
 
 For Ubuntu 16.04:
 
-    sudo apt-get update
+    sudo apt update
     sudo apt install build-essential autoconf automake libtool pkg-config git \
                      libboost-all-dev libdb++-dev libssl-dev bsdmainutils
 
